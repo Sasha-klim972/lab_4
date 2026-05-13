@@ -37,3 +37,5 @@
 * **Порівняння:** Метод `equals` у класі `Clothing` тепер виконує "глибоке" порівняння, звертаючись до перевизначених методів `equals` класів `Word` та `Letter`.
 
 ## Відео
+https://github.com/user-attachments/assets/f4a5501e-df75-4d97-9ae6-7c75534e3a96
+
